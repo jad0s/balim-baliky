@@ -168,5 +168,4 @@ cp %{SOURCE1} LICENSE	#we have to add the LICENSE file manually since upstream d
 %endif
 
 %changelog
-* Thu May 29 2025 jados <jados42008@gmail.com> - 0.2.3-1
-- Initial package for fedora
+%autochangelog
